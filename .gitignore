@@ -1,0 +1,9 @@
+# Never commit proprietary stock or compiled firmware binaries
+build/
+*.bin
+*.syx
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db

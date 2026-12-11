@@ -1,5 +1,7 @@
 # Launchkey 25 MK3 Sequencer Mod
 
+[Support on Ko-fi](https://ko-fi.com/aveycole) | [Buy Me a Coffee](https://buymeacoffee.com/aveycole)
+
 A custom, bare-metal ARM Thumb-2 firmware modification for the **Novation Launchkey 25 MK3** that adds a stock-feeling, onboard **16-track × 16-step MIDI sequencer** with multi-step **Ties**, per-track polymeters, and dual **`CTRL` / `CC`** knob modes — working over both **USB MIDI** and **5-pin DIN MIDI Out** (completely standalone, no computer required).
 
 > **Hardware Compatibility:** Specifically built and hardware-verified for the **Novation Launchkey 25 MK3** running stock firmware **v1.2 (build `000228`)**.  
@@ -99,3 +101,12 @@ On macOS / Linux, you can send `build/launchkey25-mk3-sequencer.syx` to `LKMK3 B
 
 MIT License — see [LICENSE](LICENSE).  
 Not affiliated with or endorsed by Novation / Focusrite.
+
+## Support
+<p align="center">
+  <img src="assets/cheddar-butt.jpg" width="260" alt="Gray and white cat yawning among dry oak leaves"><br>
+  <em>Cheddar Butt</em>
+</p>
+<p align="center">
+  <a href="https://ko-fi.com/aveycole">Support on Ko-fi</a> | <a href="https://buymeacoffee.com/aveycole">Buy Me a Coffee</a>
+</p>
